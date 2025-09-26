@@ -1,0 +1,125 @@
+﻿<Window x:Class="ozkandagli_calculate.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ozkandagli_calculate"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="550" Width="400"
+        Background="#121212"
+        WindowStartupLocation="CenterScreen">
+    
+    <Grid Margin="20">
+        <Grid.Resources>
+
+            <!-- Style global des boutons -->
+            <Style TargetType="Button">
+                <Setter Property="FontSize" Value="24"/>
+                <Setter Property="FontWeight" Value="Bold"/>
+                <Setter Property="Foreground" Value="#FAFAFA"/>
+                <Setter Property="Background" Value="#1E1E1E"/>
+                <Setter Property="Margin" Value="6"/>
+                <Setter Property="Padding" Value="12"/>
+                <Setter Property="Cursor" Value="Hand"/>
+                <Setter Property="BorderThickness" Value="0"/>
+                <Setter Property="Effect">
+                    <Setter.Value>
+                        <DropShadowEffect Color="Black" BlurRadius="10" ShadowDepth="2" Opacity="0.4"/>
+                    </Setter.Value>
+                </Setter>
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}" CornerRadius="16">
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+                <Style.Triggers>
+                    <Trigger Property="IsMouseOver" Value="True">
+                        <Setter Property="Background" Value="#2C2C2C"/>
+                        <Setter Property="Effect">
+                            <Setter.Value>
+                                <DropShadowEffect Color="#00FFFF" BlurRadius="15" ShadowDepth="0" Opacity="0.6"/>
+                            </Setter.Value>
+                        </Setter>
+                    </Trigger>
+                </Style.Triggers>
+            </Style>
+
+            <!-- Style des opérateurs -->
+            <Style x:Key="OperatorButtonStyle" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                <Setter Property="Background" Value="#2A2A40"/>
+            </Style>
+
+            <!-- Égal -->
+            <Style x:Key="EqualButtonStyle" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                <Setter Property="Background" Value="#5C6BC0"/>
+            </Style>
+
+            <!-- Clear -->
+            <Style x:Key="ClearButtonStyle" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                <Setter Property="Background" Value="#D32F2F"/>
+            </Style>
+
+        </Grid.Resources>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Écran de la calculatrice -->
+        <TextBox x:Name="TB_display"
+                 FontSize="36"
+                 FontWeight="Bold"
+                 Background="#1A1A1A"
+                 Foreground="White"
+                 BorderThickness="0"
+                 Height="80"
+                 Margin="0 0 0 20"
+                 TextAlignment="Right"
+                 VerticalContentAlignment="Center"
+                 IsReadOnly="True"
+                 BorderBrush="Transparent"
+                 Padding="10"
+                 />
+
+        <!-- Grille de boutons -->
+        <UniformGrid Grid.Row="1" Columns="4" Rows="5">
+
+            <!-- Ligne 1 -->
+            <Button Content="1" Click="BTN_1_Click"/>
+            <Button Content="2" Click="BTN_2_Click"/>
+            <Button Content="3" Click="BTN_3_Click"/>
+            <Button Content="+" Style="{StaticResource OperatorButtonStyle}" Click="BTN_Plus_Click"/>
+
+            <!-- Ligne 2 -->
+            <Button Content="4" Click="BTN_4_Click"/>
+            <Button Content="5" Click="BTN_5_Click"/>
+            <Button Content="6" Click="BTN_6_Click"/>
+            <Button Content="-" Style="{StaticResource OperatorButtonStyle}" Click="BTN_moins_Click"/>
+
+            <!-- Ligne 3 -->
+            <Button Content="7" Click="BTN_7_Click"/>
+            <Button Content="8" Click="BTN_8_Click"/>
+            <Button Content="9" Click="BTN_9_Click"/>
+            <Button Content="×" Style="{StaticResource OperatorButtonStyle}" Click="BTN_fois_Click_1"/>
+
+            <!-- Ligne 4 -->
+            <Button Content="0" Click="BTN_0_Click"/>
+            <Button Content="CLR" Style="{StaticResource ClearButtonStyle}" Click="BTN_clear_Click"/>
+            <Button Content="=" Style="{StaticResource EqualButtonStyle}" Click="BTN_égale_Click"/>
+            <Button Content="÷" Style="{StaticResource OperatorButtonStyle}" Click="BTN_divisé_Click_1"/>
+            
+            <!-- ligne 5 -->
+            <Button Content="tan" Style="{StaticResource OperatorButtonStyle}" Click="BTN_tan_Click"/>
+            <Button Content="cos" Style="{StaticResource OperatorButtonStyle}" Click="BTN_cos_Click"/>
+            <Button Content="sin" Style="{StaticResource OperatorButtonStyle}" Click="BTN_sin_Click"/>
+            <Button Content="," Style="{StaticResource OperatorButtonStyle}" Click="BTN_virgule_Click"/>
+       
+
+        </UniformGrid>
+    </Grid>
+</Window>

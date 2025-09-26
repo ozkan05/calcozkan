@@ -1,0 +1,16 @@
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\bin\Debug\ozkandagli_calculate.exe.config
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\bin\Debug\ozkandagli_calculate.exe
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\bin\Debug\ozkandagli_calculate.pdb
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\ozkandagli_calculate.csproj.AssemblyReference.cache
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\MainWindow.g.cs
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\App.g.cs
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\ozkandagli_calculate_MarkupCompile.cache
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\ozkandagli_calculate_MarkupCompile.lref
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\MainWindow.baml
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\ozkandagli_calculate.g.resources
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\ozkandagli_calculate.Properties.Resources.resources
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\ozkandagli_calculate.csproj.GenerateResource.cache
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\ozkandagli_calculate.csproj.CoreCompileInputs.cache
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\ozkandagli_calculate.exe
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\ozkandagli_calculate.pdb
+C:\Users\slab42\Source\Repos\ozkandagli_calculate\ozkandagli_calculate\obj\Debug\ozkandagli_calculate.exe.config
